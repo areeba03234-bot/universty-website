@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<header>
+    <h1>UniConnect</h1>
+    <p>Weekly Class Timetable</p>
+</header>
+
+<nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn">&#9776; Menu</label>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="departments.html">Departments</a>
+        <a href="courses.html">Courses</a>
+        <a href="timetable.html" class="active" aria-current="page">Timetable</a>
+        <a href="notices.html">Notices</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<div class="breadcrumb"><a href="index.html">Home</a> &raquo; <span>Timetable</span></div>
+<section>
+    <h2>Weekly Timetable</h2>
+
+    <p class="hint">Choose a day to see only that day's classes.</p>
+
+    <input type="radio" name="day" id="f-all" class="filter-radio" checked>
+    <input type="radio" name="day" id="f-mon" class="filter-radio">
+    <input type="radio" name="day" id="f-tue" class="filter-radio">
+    <input type="radio" name="day" id="f-wed" class="filter-radio">
+    <input type="radio" name="day" id="f-thu" class="filter-radio">
+    <input type="radio" name="day" id="f-fri" class="filter-radio">
+
+    <div class="filters">
+        <label for="f-all">All Days</label>
+        <label for="f-mon">Mon</label>
+        <label for="f-tue">Tue</label>
+        <label for="f-wed">Wed</label>
+        <label for="f-thu">Thu</label>
+        <label for="f-fri">Fri</label>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Subject</th>
+                <th>Time</th>
+                <th>Room</th>
+            </tr>
+
+            <tr class="row mon">
+                <td>Monday</td>
+                <td>ICT</td>
+                <td>09:00 AM</td>
+                <td>101</td>
+            </tr>
+
+            <tr class="row tue">
+                <td>Tuesday</td>
+                <td>Programming</td>
+                <td>10:00 AM</td>
+                <td>102</td>
+            </tr>
+
+            <tr class="row wed">
+                <td>Wednesday</td>
+                <td>Mathematics</td>
+                <td>11:00 AM</td>
+                <td>103</td>
+            </tr>
+
+            <tr class="row thu">
+                <td>Thursday</td>
+                <td>Web Development</td>
+                <td>09:00 AM</td>
+                <td>Lab 1</td>
+            </tr>
+
+            <tr class="row fri">
+                <td>Friday</td>
+                <td>English</td>
+                <td>10:00 AM</td>
+                <td>105</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<section>
+    <details class="add-class">
+        <summary>&#43; Add a Class to Timetable</summary>
+
+        <form action="mailto:support@uniconnect.example?subject=New%20Timetable%20Class" method="post" enctype="text/plain">
+            <label for="t-day">Day</label>
+            <select id="t-day" name="Day">
+                <option>Monday</option>
+                <option>Tuesday</option>
+                <option>Wednesday</option>
+                <option>Thursday</option>
+                <option>Friday</option>
+                <option>Saturday</option>
+            </select>
+
+            <label for="t-sub">Subject</label>
+            <input type="text" id="t-sub" name="Subject" placeholder="e.g. Database Systems" required>
+
+            <label for="t-time">Time</label>
+            <input type="time" id="t-time" name="Time" required>
+
+            <label for="t-room">Room</label>
+            <input type="text" id="t-room" name="Room" placeholder="e.g. 104 or Lab 2" required>
+
+            <button type="submit">Add Class</button>
+        </form>
+
+        <p class="note">Note: this form sends your class details by email to the timetable coordinator, who adds it to the table above.</p>
+    </details>
+</section>
+
+<footer>
+    <p>UniConnect | ICTL Semester Project</p>
+    <p><a href="#top">&uarr; Back to top</a></p>
+</footer>
+
+</body>
+</html>

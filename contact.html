@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<header>
+    <h1>UniConnect</h1>
+    <p>Contact Information</p>
+</header>
+
+<nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn">&#9776; Menu</label>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="departments.html">Departments</a>
+        <a href="courses.html">Courses</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="notices.html">Notices</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </div>
+</nav>
+
+<div class="breadcrumb"><a href="index.html">Home</a> &raquo; <span>Contact</span></div>
+<section>
+    <h2>Contact Us</h2>
+
+    <p>Email: support@uniconnect.example</p>
+    <p>Location: Karachi, Pakistan</p>
+
+    <form action="mailto:support@uniconnect.example" method="post" enctype="text/plain">
+        <label for="name">Student Name</label>
+        <input type="text" id="name" name="Student Name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="Email" placeholder="Enter your email" required>
+
+        <label for="dept">Department</label>
+        <select id="dept" name="Department">
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Software Engineering</option>
+            <option>Business Administration</option>
+        </select>
+
+        <label for="msg">Message</label>
+        <textarea id="msg" name="Message" placeholder="Write your message"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>UniConnect | ICTL Semester Project</p>
+    <p><a href="#top">&uarr; Back to top</a></p>
+</footer>
+
+</body>
+</html>
